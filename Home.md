@@ -1,6 +1,7 @@
 # Welcome to the Manager-by-STB wiki!
 
-* To find Game Save/Configuration Path a good Source is [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Main_Page)
+**Tipps**
+* To find Game the Save or Configuration Path I recommend [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Main_Page)
 * To make sure your [JSON](https://en.wikipedia.org/wiki/JSON) is correct formatted use some [JSON Formatter & Validator](https://jsonformatter.curiousconcept.com/)
 
 **Change Window (Game) Settings**
