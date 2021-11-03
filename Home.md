@@ -4,7 +4,7 @@ To find Game Save/Configuration Path a good Source is [PCGamingWiki](https://www
 
 **Change Window (Game) Settings**
 * [XML File](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/XML-File)
-* Text (StringReplace) File
+* [Text (StringReplace) File](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Text-(StringReplace)-File)
 * [Ini-File](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Ini-File)
 * JSON File
-* [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) (RegEdit)
+* [Windows Registry](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Windows-Registry)
