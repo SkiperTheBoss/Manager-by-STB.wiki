@@ -5,4 +5,4 @@
 * Text (StringReplace) File
 * Ini File
 * JSON File
-* [https://en.wikipedia.org/wiki/Windows_Registry](Windows Registry) (RegEdit)
+* [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) (RegEdit)
