@@ -21,7 +21,9 @@
 ```
 
 The Result would be:
-`<Element First="Value1" Second="Value2" Third="Value3>Text</Element>`
+```xml 
+<Element First="Value1" Second="Value2" Third="Value3>Text</Element>
+```
 
 ### Example for the Game [Distance](https://store.steampowered.com/app/233610/Distance/)
 
@@ -31,7 +33,7 @@ The Result would be:
         "Methode":"XML",
         "Set":{
             "Fullscreen":{
-                "Value":"FALSE"
+                "Value":"false"
             },
             "ResolutionWidth":{
                 "Value":"1600"
