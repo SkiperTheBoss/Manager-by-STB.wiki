@@ -6,13 +6,14 @@ More Details will coming soon...
 {
     "Gang Beasts":{
 	// Path to the Game Folder
-        "Path":..\Steam\\steamapps\\common\\Gang Beasts",
+        "Path":<SteamPath>\\steamapps\\common\\Gang Beasts",
 	// Execute of the Game
         "Execute":"Gang Beasts.exe",
-	// Start in Window Mode
+	// Parameters of the Game; If AppID is enabled Steam Parameters also works!
         "Parameters":"-windowed",
 	// It is recommended and for some Games required to start over Steam. In this case add the AppID which you can find when you visit the Steam Store
         "Steam":{
+            // ID can be found at the Shop URL see here -> https://store.steampowered.com/app/285900/Gang_Beasts/
             "AppID":"285900"
         },
 	// https://docs.microsoft.com/en-us/windows/win32/winmsg/window-styles
