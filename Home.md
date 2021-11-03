@@ -8,5 +8,5 @@
 * [XML File](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/XML-File)
 * [Text (StringReplace) File](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Text-(StringReplace)-File)
 * [Ini-File](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Ini-File)
-* JSON File
+* JSON File (Work in Progress)
 * [Windows Registry](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Windows-Registry)
