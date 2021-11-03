@@ -6,7 +6,7 @@ More Details will coming soon...
 {
     "Gang Beasts":{
 	// Path to the Game Folder
-        "Path":<SteamPath>\\steamapps\\common\\Gang Beasts",
+        "Path":"<SteamPath>\\steamapps\\common\\Gang Beasts",
 	// Execute of the Game
         "Execute":"Gang Beasts.exe",
 	// Parameters of the Game; If AppID is enabled Steam Parameters also works!
