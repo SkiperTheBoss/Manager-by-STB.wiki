@@ -2,7 +2,7 @@
 
 ### That is how the Structure looks like
 
-```
+```javascript
 "Settings":{
     "Path/Filename.Extension":{
         "Methode":"XML",
@@ -25,7 +25,7 @@ The Result would be:
 
 ### Example for the Game [Distance](https://store.steampowered.com/app/233610/Distance/)
 
-```
+```javascript
 "Settings":{
     "C:\\Users\\USERNAME\\Documents\\My Games\\Distance\\Settings\\GraphicsSettings.xml":{
         "Methode":"XML",
