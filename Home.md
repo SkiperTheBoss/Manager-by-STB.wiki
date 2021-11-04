@@ -10,3 +10,7 @@
 * [Ini-File](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Ini-File)
 * JSON File (Work in Progress)
 * [Windows Registry](https://github.com/SkiperTheBoss/Manager-by-STB/wiki/Windows-Registry)
+
+**Links**
+* [Steam Application IDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs)
+* [Command Line Options - Steam (Windows)](https://developer.valvesoftware.com/wiki/Command_Line_Options#Steam_.28Windows.29)
