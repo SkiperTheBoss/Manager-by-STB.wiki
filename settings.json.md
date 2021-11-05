@@ -11,7 +11,7 @@
             "ID": 0,
             // ID parent Window
             "IsAttach": 0
-        }
+        },
         // Enable/Disable Debug; 0 = Disable; 1 = Enable
         "Borders": "1"
     },
